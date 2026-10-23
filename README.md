@@ -1,48 +1,96 @@
-## Hola, soy Henry 👋
+# Hola, soy Henry 👋
 
-Soy desarrollador de software con **experiencia práctica construyendo aplicaciones web, software empresarial y herramientas de automatización**.
+Soy desarrollador de software y estudiante de Ingeniería de Software, con experiencia práctica en el desarrollo de aplicaciones, software empresarial y herramientas de automatización.
 
-Tengo 17 años y nací y crecí en Sinaloa, México.
+Me interesa construir soluciones que resuelvan problemas reales, optimicen procesos y conviertan tareas repetitivas en flujos de trabajo más eficientes.
 
-## ⚡️ Habilidades
+📍 Sinaloa, México
 
-* **Lenguajes principales:** JavaScript, TypeScript, Python
-* **Lenguajes adicionales:** C, C++, Java, Kotlin, Dart, Swift, Bash
-* **Librerías y herramientas:** React, ExcelJS, Discord.js, Seyfert, OpenCV, NumPy, Puppeteer
+## Habilidades
 
-## 🏋️ Hobbies
-* Gym
-* Estudiar
-* Escuchar música
-* Aprender cosas nuevas
+### Sistemas operativos
 
-## 🎓 Educación
+[![OS](https://skillicons.dev/icons?i=apple,linux,windows,ubuntu,arch,android&perline=8)](https://github.com/tandpfun/skill-icons)
 
-### Preparatoria / Bachillerato Técnico
+### Lenguajes
 
-Cursé un bachillerato técnico en **Informática** en el ***Colegio Nacional de Educación Profesional Técnica (CONALEP)***, plantel 115, Navolato, Sinaloa.
-Programa de 6 semestres (3 años), con un **promedio general de 100 / 100**.
+[![Languages](https://skillicons.dev/icons?i=ts,js,py,c,cpp,html,css,bash,swift,dart,java,kotlin&perline=8)](https://github.com/tandpfun/skill-icons)
 
-Durante esta etapa reforcé conocimientos en **bases de datos**, **programación web**, **desarrollo de aplicaciones de escritorio**, **instalación de redes** y **mantenimiento de equipo de cómputo**, destacando por mi rápida capacidad de aprendizaje y mi habilidad para resolver problemas prácticos y lógicos, tanto de forma individual como en equipo.
+### Frameworks y tecnologías
 
-## 📚 Educación complementaria
+[![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,prisma,postgres,mongodb,opencv&perline=8)](https://github.com/tandpfun/skill-icons)
 
-### Datacamp
+### Herramientas de desarrollo
 
-![GitHub Foundations](https://img.shields.io/badge/GitHub_Foundations-In%20Progress-181717?style=for-the-badge&logo=github)
+[![Tools](https://skillicons.dev/icons?i=git,github,pnpm,bun,vscode,neovim,postman,npm&perline=8)](https://github.com/tandpfun/skill-icons)
 
-## 💼 Experiencia Laboral
+### Infraestructura y despliegue
+
+[![Infrastructure](https://skillicons.dev/icons?i=docker,nginx,cloudflare,aws,azure,ubuntu&perline=8)](https://github.com/tandpfun/skill-icons)
+
+### Otras tecnologías y herramientas
+
+[![Extras](https://skillicons.dev/icons?i=arduino,discordjs,notion,obsidian,markdown,vercel&perline=8)](https://github.com/tandpfun/skill-icons)
+
+## Experiencia laboral
 
 ### Maquinaria del Humaya · John Deere
+**Desarrollador en el área de TI**  
+*Septiembre de 2025 – Enero de 2026*
 
-**Desarrollador en Área de TI**
+Como parte de mi formación técnica en informática, participé en un entorno laboral real, aplicando conocimientos de programación y desarrollo de software para apoyar procesos operativos.
 
-*Septiembre 2025 – Enero 2026*
+- Desarrollé herramientas para automatizar tareas y reducir trabajo manual.
+- Implementé soluciones para procesar información y agilizar flujos de trabajo.
+- Utilicé TypeScript y Python para desarrollar herramientas de automatización.
+- Trabajé con ExcelJS, OpenCV, NumPy y Tesseract en tareas de procesamiento de datos y reconocimiento de información.
 
-Como parte del programa educativo de mi preparatoria, participé en un entorno laboral real donde apliqué mis conocimientos de informática y desarrollo de software.
+**Tecnologías utilizadas:** TypeScript, Python, ExcelJS, OpenCV, NumPy y Tesseract.
 
-Durante esta experiencia desarrollé soluciones capaces de **procesar grandes volúmenes de información y automatizar tareas**, lo que permitió **agilizar procesos que anteriormente se realizaban de forma manual**, mejorando la eficiencia del personal y reduciendo tiempos operativos.
+## Proyectos destacados
 
-#### 📦 Herramientas, lenguajes y librerías utilizadas
+### [ewwpos](https://github.com/ewwhenry/ewwpos)
 
-Utilicé principalmente **TypeScript** y **Python**, apoyándome en librerías como **ExcelJS**, **OpenCV**, **NumPy** y **Tesseract** para desarrollar software de automatización enfocado en el procesamiento de datos y la ejecución automática de acciones del usuario.
+Sistema de punto de venta orientado a distintos tipos de negocios, con funcionalidades de gestión de productos e inventario. El proyecto contempla el funcionamiento sin conexión como uno de sus requisitos principales.
+
+**Tecnologías:** TypeScript, NestJS, Prisma y PostgreSQL.
+
+### [Proyecto Arduino](https://github.com/ewwhenry/ITDS295-proyecto-arduino)
+
+Proyecto académico de electrónica y programación con Arduino, enfocado en la integración de sensores, actuadores y componentes de salida para implementar un sistema interactivo.
+
+**Tecnologías:** C/C++, Arduino y electrónica.
+
+## Educación
+
+### Universidad Autónoma de Occidente (UAdeO)
+**Ingeniería de Software** · En curso  
+Culiacán, Sinaloa, México
+
+### CONALEP 115 — Navolato, Sinaloa
+**Profesional Técnico-Bachiller en Informática**  
+Desarrollo de Sistemas · Generación 2023–2026
+
+## Educación complementaria
+
+### DataCamp
+
+- [Introduction to Git](https://www.datacamp.com/completed/statement-of-accomplishment/course/91e056241a4d06fe681d4982dd2d60e7a7ea8be2?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
+- [Intermediate Git](https://www.datacamp.com/completed/statement-of-accomplishment/course/29732eabb6e75fcc695940d938c539d75fa54bcf?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
+
+Formación complementaria en control de versiones, gestión del historial de cambios y trabajo con repositorios mediante Git.
+
+## Intereses
+
+- Desarrollo de software y nuevas tecnologías.
+- Aprendizaje continuo.
+- Entrenamiento en el gimnasio.
+- Música.
+
+## 📫 Contacto
+
+- **GitHub:** [@ewwhenry](https://github.com/ewwhenry)
+- **Portafolio:** [ewwhenry.xyz](https://ewwhenry.xyz)
+- **LinkedIn:** [Enrique Mercado Gutierrez](https://www.linkedin.com/in/enrique-mercado-gutierrez-b7b062330)
+
+Abierto a oportunidades de prácticas profesionales y posiciones junior en desarrollo de software.
