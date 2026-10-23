@@ -25,6 +25,12 @@ Programa de 6 semestres (3 años), con un **promedio general de 100 / 100**.
 
 Durante esta etapa reforcé conocimientos en **bases de datos**, **programación web**, **desarrollo de aplicaciones de escritorio**, **instalación de redes** y **mantenimiento de equipo de cómputo**, destacando por mi rápida capacidad de aprendizaje y mi habilidad para resolver problemas prácticos y lógicos, tanto de forma individual como en equipo.
 
+## 📚 Educación complementaria
+
+### Datacamp
+
+![GitHub Foundations](https://img.shields.io/badge/GitHub_Foundations-In%20Progress-181717?style=for-the-badge&logo=github)
+
 ## 💼 Experiencia Laboral
 
 ### Maquinaria del Humaya · John Deere
