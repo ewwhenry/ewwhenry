@@ -22,7 +22,7 @@ Me interesa construir soluciones que resuelvan problemas reales, optimicen proce
 
 ### Herramientas de desarrollo
 
-[![Tools](https://skillicons.dev/icons?i=git,github,pnpm,bun,vscode,neovim,postman,npm&perline=8)](https://github.com/tandpfun/skill-icons)
+[![Tools](https://skillicons.dev/icons?i=git,github,pnpm,yarn,bun,vscode,neovim,postman,npm,idea&perline=8)](https://github.com/tandpfun/skill-icons)
 
 ### Infraestructura y despliegue
 
