@@ -75,10 +75,13 @@ Desarrollo de Sistemas · Generación 2023–2026
 
 ### DataCamp
 
-- [Introduction to Git](https://www.datacamp.com/completed/statement-of-accomplishment/course/91e056241a4d06fe681d4982dd2d60e7a7ea8be2?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
-- [Intermediate Git](https://www.datacamp.com/completed/statement-of-accomplishment/course/29732eabb6e75fcc695940d938c539d75fa54bcf?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
+- [GitHub Foundations Track](https://www.datacamp.com/completed/statement-of-accomplishment/track/3e8cc24cd418d4e52571616c858a24c5015f56ab?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
+  - [Introduction to Git](https://www.datacamp.com/completed/statement-of-accomplishment/course/91e056241a4d06fe681d4982dd2d60e7a7ea8be2?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
+  - [Intermediate Git](https://www.datacamp.com/completed/statement-of-accomplishment/course/29732eabb6e75fcc695940d938c539d75fa54bcf?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
+  - [Introduction to GitHub Concepts](https://www.datacamp.com/completed/statement-of-accomplishment/course/866c26e7f4302aeb63701b04fe11d6569ed24f1b?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
+  - [Intermediate GitHub Concepts](https://www.datacamp.com/completed/statement-of-accomplishment/course/6980a896fe5aad254d8bad4948398b6d5181c25c?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
 
-Formación complementaria en control de versiones, gestión del historial de cambios y trabajo con repositorios mediante Git.
+Formación integral en control de versiones con Git y flujos de trabajo colaborativos en GitHub, abarcando gestión de repositorios, estrategias de ramificación, pull requests, resolución de conflictos y buenas prácticas en desarrollo de software.
 
 ## Intereses
 
