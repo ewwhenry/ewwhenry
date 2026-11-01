@@ -18,7 +18,7 @@ Me interesa construir soluciones que resuelvan problemas reales, optimicen proce
 
 ### Frameworks y tecnologías
 
-[![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,prisma,postgres,mongodb,opencv&perline=8)](https://github.com/tandpfun/skill-icons)
+[![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,prisma,postgres,mongodb,opencv,spring&perline=8)](https://github.com/tandpfun/skill-icons)
 
 ### Herramientas de desarrollo
 
