@@ -14,23 +14,23 @@ Me interesa construir soluciones que resuelvan problemas reales, optimicen proce
 
 ### Lenguajes
 
-[![Languages](https://skillicons.dev/icons?i=ts,js,py,c,cpp,html,css,bash,swift,dart,java,kotlin&perline=8)](https://github.com/tandpfun/skill-icons)
+[![Languages](https://skillicons.dev/icons?i=ts,js,py,c,cpp,html,css,bash,swift,dart,java,kotlin&perline=12)](https://github.com/tandpfun/skill-icons)
 
 ### Frameworks y tecnologías
 
-[![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,prisma,postgres,mongodb,opencv,spring&perline=8)](https://github.com/tandpfun/skill-icons)
+[![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,prisma,postgres,mongodb,opencv,spring&perline=12)](https://github.com/tandpfun/skill-icons)
 
 ### Herramientas de desarrollo
 
-[![Tools](https://skillicons.dev/icons?i=git,github,pnpm,yarn,bun,vscode,neovim,postman,npm,idea&perline=8)](https://github.com/tandpfun/skill-icons)
+[![Tools](https://skillicons.dev/icons?i=git,github,pnpm,yarn,bun,vscode,neovim,postman,npm,idea&perline=12)](https://github.com/tandpfun/skill-icons)
 
 ### Infraestructura y despliegue
 
-[![Infrastructure](https://skillicons.dev/icons?i=docker,nginx,cloudflare,aws,azure,ubuntu&perline=8)](https://github.com/tandpfun/skill-icons)
+[![Infrastructure](https://skillicons.dev/icons?i=docker,nginx,cloudflare,aws,azure,ubuntu&perline=12)](https://github.com/tandpfun/skill-icons)
 
 ### Otras tecnologías y herramientas
 
-[![Extras](https://skillicons.dev/icons?i=arduino,discordjs,notion,obsidian,markdown,vercel&perline=8)](https://github.com/tandpfun/skill-icons)
+[![Extras](https://skillicons.dev/icons?i=arduino,discordjs,notion,obsidian,markdown,vercel&perline=12)](https://github.com/tandpfun/skill-icons)
 
 ## Experiencia laboral
 
