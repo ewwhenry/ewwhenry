@@ -6,6 +6,10 @@ Me interesa construir soluciones que resuelvan problemas reales, optimicen proce
 
 📍 Sinaloa, México
 
+<a href="https://learn.microsoft.com/en-us/users/enriquemercadogutierrez-0689/">
+  <img src="https://img.shields.io/badge/Microsoft-GitHub%20Foundations-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Foundations Certification"/>
+</a>
+
 ## Habilidades
 
 ### Sistemas operativos
@@ -60,6 +64,18 @@ Sistema de punto de venta orientado a distintos tipos de negocios, con funcional
 Proyecto académico de electrónica y programación con Arduino, enfocado en la integración de sensores, actuadores y componentes de salida para implementar un sistema interactivo.
 
 **Tecnologías:** C/C++, Arduino y electrónica.
+
+## Certificaciones
+
+<a href="https://learn.microsoft.com/en-us/users/enriquemercadogutierrez-0689/">
+  <img src="https://img.shields.io/badge/Microsoft-GitHub%20Foundations-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Foundations Certification"/>
+</a>
+
+**GitHub Foundations — Microsoft**
+
+- **Estado:** Certificado
+- **Fecha de obtención:** 30 de noviembre de 2026
+- **Verificación:** [Microsoft Learn — Credenciales](https://learn.microsoft.com/en-us/users/enriquemercadogutierrez-0689/)
 
 ## Educación
 
